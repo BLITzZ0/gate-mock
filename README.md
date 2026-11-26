@@ -1,4 +1,4 @@
-# GATE Practice Platform (offline, open source)
+# GATE Practice Platform (offline)
 
 A browser-based mock-test platform in the GATE exam format. No server, no internet, no build step.
 
